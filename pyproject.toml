@@ -1,0 +1,17 @@
+[project]
+name = "ccot-geometry"
+version = "0.1.0"
+description = "Neural geometry of continuous chain-of-thought representations (Coconut, CODI, NLP baselines)"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "peft",
+    "huggingface-hub",
+    "safetensors",
+    "datasets",
+    "numpy",
+    "matplotlib",
+    "tqdm",
+    "ipykernel",
+]
